@@ -471,9 +471,11 @@ flowchart TB
 
 Bayangkan dua tabel sebagai dua himpunan **A** (kiri) dan **B** (kanan) yang saling berpotongan. Diagram klasik di bawah ini meringkas semua tipe JOIN:
 
-![SQL Joins Venn Diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/SQL_Joins.svg/800px-SQL_Joins.svg.png)
+<p align="center">
+  <img src="assets/sql-joins.svg" alt="SQL Joins Venn Diagram" width="640">
+</p>
 
-<sub>Sumber gambar: [SQL Joins.svg](https://commons.wikimedia.org/wiki/File:SQL_Joins.svg) oleh Arbeck, lisensi [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), via Wikimedia Commons.</sub>
+<sub>Sumber gambar: [SQL Joins.svg](https://commons.wikimedia.org/wiki/File:SQL_Joins.svg) oleh Arbeck, lisensi [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), via Wikimedia Commons. Disimpan lokal di [`assets/sql-joins.svg`](assets/sql-joins.svg).</sub>
 
 | JOIN | Bagian yang diambil | Setara himpunan | Baris dari sisi yang tak match |
 |---|---|---|---|
