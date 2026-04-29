@@ -469,21 +469,11 @@ flowchart TB
 
 ### Visualisasi Tipe JOIN
 
-Bayangkan dua tabel sebagai dua himpunan **A** (kiri) dan **B** (kanan) yang saling berpotongan:
+Bayangkan dua tabel sebagai dua himpunan **A** (kiri) dan **B** (kanan) yang saling berpotongan. Diagram klasik di bawah ini meringkas semua tipe JOIN:
 
-```text
-        ┌─────────────┐   ┌─────────────┐
-        │             │   │             │
-        │      A      │ ∩ │      B      │
-        │   (kiri)    │   │   (kanan)   │
-        │             │   │             │
-        └─────────────┘   └─────────────┘
-              ↑                  ↑
-         hanya di A         hanya di B
-                  ↑       ↑
-                   irisan
-                  (A ∩ B)
-```
+![SQL Joins Venn Diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/SQL_Joins.svg/800px-SQL_Joins.svg.png)
+
+<sub>Sumber gambar: [SQL Joins.svg](https://commons.wikimedia.org/wiki/File:SQL_Joins.svg) oleh Arbeck, lisensi [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), via Wikimedia Commons.</sub>
 
 | JOIN | Bagian yang diambil | Setara himpunan | Baris dari sisi yang tak match |
 |---|---|---|---|
