@@ -467,17 +467,31 @@ flowchart TB
     J --> Cross[CROSS JOIN<br/>cartesian: semua x semua<br/>hati-hati hasil ledakan]
 ```
 
-### Diagram Venn
+### Visualisasi Tipe JOIN
 
-```mermaid
-flowchart LR
-    A((A)) --- B((B))
+Bayangkan dua tabel sebagai dua himpunan **A** (kiri) dan **B** (kanan) yang saling berpotongan:
+
+```text
+        ┌─────────────┐   ┌─────────────┐
+        │             │   │             │
+        │      A      │ ∩ │      B      │
+        │   (kiri)    │   │   (kanan)   │
+        │             │   │             │
+        └─────────────┘   └─────────────┘
+              ↑                  ↑
+         hanya di A         hanya di B
+                  ↑       ↑
+                   irisan
+                  (A ∩ B)
 ```
 
-- **INNER** = irisan A ∩ B
-- **LEFT** = A (termasuk yang tidak ada di B → NULL)
-- **RIGHT** = B
-- **FULL** = A ∪ B
+| JOIN | Bagian yang diambil | Setara himpunan | Baris dari sisi yang tak match |
+|---|---|---|---|
+| `INNER JOIN` | Hanya **irisan** | A ∩ B | dibuang |
+| `LEFT JOIN` | Semua **A** + irisan | A | kolom B = `NULL` |
+| `RIGHT JOIN` | Semua **B** + irisan | B | kolom A = `NULL` |
+| `FULL OUTER JOIN` | **Semua** A & B | A ∪ B | sisi tak match = `NULL` |
+| `CROSS JOIN` | Cartesian product | A × B | tidak ada kondisi join |
 
 ### Contoh
 
