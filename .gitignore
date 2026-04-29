@@ -1,0 +1,11 @@
+# Personal learning plan — tidak dipublish ke repo publik
+Learning-Plan.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
